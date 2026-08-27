@@ -158,9 +158,20 @@ transform: perspective(120px) rotateX(-180deg) rotateY(-179.9deg);
 .service-image {
 	object-fit: cover;
 	border-radius: 10%;
-	height: 250px;
-	width: 170px;
+	height: 400px;
+	max-width: 100%;
+	width: stretch;
 	
+}
+
+@media only screen and (max-width: 600px) {
+.service-image {
+	object-fit: cover;
+	border-radius: 10%;
+	height: 250px;
+	max-width: 100%;
+	width: stretch;
+}
 }
 
 iframe{
@@ -832,7 +843,4 @@ a{
     font-weight: bold;
     line-height: 1.1;
     color: #000000;
-}
-.container-fluid {
-	padding-right: 30px;
 }
